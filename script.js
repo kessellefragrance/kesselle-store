@@ -1,12 +1,12 @@
 // Replace the sample prices, descriptions and WhatsApp number before launch.
 const WHATSAPP_NUMBER = "2348087597966"; // Use your number with country code, no + or spaces.
 const products = [
-  {id:1,name:"Big Attitude",size:"100ml",price:0,notes:"A confident statement scent. Add your fragrance notes here."},
-  {id:2,name:"Ameer",size:"100ml",price:0,notes:"An expressive fragrance with a memorable character."},
-  {id:3,name:"Oud Collection",size:"100ml",price:0,notes:"A rich, distinctive oud-inspired fragrance."},
-  {id:4,name:"Vanilla Essence",size:"50ml",price:0,notes:"A warm, comforting fragrance with a soft vanilla character."},
-  {id:5,name:"Lavender Mist",size:"50ml",price:0,notes:"A fresh aromatic fragrance for everyday moments."},
-  {id:6,name:"Citrus & Woods",size:"50ml",price:0,notes:"Bright citrus balanced with a woody finish."}
+  {id:1,name:"Big Attitude",size:"100ml",price:25000,notes:"A confident statement scent. Add your fragrance notes here."},
+  {id:2,name:"Ameer",size:"100ml",price:30000,notes:"An expressive fragrance with a memorable character."},
+  {id:3,name:"Oud Collection",size:"100ml",price:25000,notes:"A rich, distinctive oud-inspired fragrance."},
+  {id:4,name:"Vanilla Essence",size:"50ml",price:15000,notes:"A warm, comforting fragrance with a soft vanilla character."},
+  {id:5,name:"Lavender Mist",size:"50ml",price:15000,notes:"A fresh aromatic fragrance for everyday moments."},
+  {id:6,name:"Citrus & Woods",size:"50ml",price:15000,notes:"Bright citrus balanced with a woody finish."}
 ];
 let cart=[];
 const naira=n=>"₦"+Number(n).toLocaleString("en-NG");
