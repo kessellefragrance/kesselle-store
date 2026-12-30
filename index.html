@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Discover KESSELLE fine fragrances. Explore distinctive scents and order your signature fragrance.">
+  <title>KESSELLE | The Art of Fine Fragrance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">A signature scent. An unforgettable presence.</div>
+  <header class="header">
+    <a class="logo" href="#">KESSELLE<span>THE ART OF FINE FRAGRANCE</span></a>
+    <nav><a href="#shop">Shop</a><a href="#story">Our story</a><a href="#contact">Contact</a></nav>
+    <button class="cart-button" id="openCart" aria-label="Open shopping bag">BAG <span id="cartCount">0</span></button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE KESSELLE COLLECTION</p>
+        <h1>Wear your<br><em>essence.</em></h1>
+        <p class="hero-text">Fragrances made to leave a beautiful impression. Find the scent that feels unmistakably yours.</p>
+        <a class="button" href="#shop">DISCOVER THE COLLECTION</a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Elegant perfume bottle in a warm luxury setting">
+        <div class="hero-bottle"><div class="cap"></div><div class="bottle"><span>KESSELLE</span><small>EXTRAIT DE PARFUM</small></div></div>
+        <span class="art-caption">A study in scent &amp; elegance</span>
+      </div>
+    </section>
+    <section class="intro" id="story">
+      <p class="eyebrow">MORE THAN A FRAGRANCE</p>
+      <h2>Make every entrance<br><em>memorable.</em></h2>
+      <p>KESSELLE celebrates the character of fine fragrance: expressive notes, thoughtful details and scents that become part of your story.</p>
+    </section>
+    <section class="shop" id="shop">
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR SIGNATURE</p><h2>The collection</h2></div><p>Explore your next favourite scent.</p></div>
+      <div class="products" id="products"></div>
+    </section>
+    <section class="promise">
+      <p class="eyebrow">THE KESSELLE EXPERIENCE</p><h2>Fragrance, with intention.</h2>
+      <div class="promise-grid"><div><b>01</b><h3>Distinctive scents</h3><p>Explore fragrances with character and personality.</p></div><div><b>02</b><h3>Thoughtful presentation</h3><p>Every detail matters, from the first look to the final spray.</p></div><div><b>03</b><h3>Personal service</h3><p>We are here to help you find a scent worth remembering.</p></div></div>
+    </section>
+    <section class="contact" id="contact"><p class="eyebrow">LET'S TALK FRAGRANCE</p><h2>Your next signature scent<br>is waiting.</h2><p>Questions about a fragrance or an order? Speak with us directly.</p><a class="button light" id="contactWhatsApp" href="#" target="_blank" rel="noopener">CHAT WITH KESSELLE</a></section>
+  </main>
+  <footer><a class="logo" href="#">KESSELLE<span>THE ART OF FINE FRAGRANCE</span></a><p>© <span id="year"></span> KESSELLE. All rights reserved.</p><a href="#shop">Explore fragrances ↑</a></footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Shopping bag">
+    <div class="cart-head"><h2>Your bag</h2><button id="closeCart" aria-label="Close bag">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty">Your bag is waiting for something beautiful.</p></div>
+    <div class="cart-bottom"><div class="total"><span>Subtotal</span><strong id="cartTotal">₦0</strong></div><button class="button checkout" id="checkout">ORDER ON WHATSAPP</button><small>You'll confirm availability and delivery details with our team.</small></div>
+  </aside>
+  <script src="script.js"></script>
+</body>
+</html>
