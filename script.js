@@ -1,5 +1,5 @@
 // Replace the sample prices, descriptions and WhatsApp number before launch.
-const WHATSAPP_NUMBER = "2348000000000"; // Use your number with country code, no + or spaces.
+const WHATSAPP_NUMBER = "2348087597966"; // Use your number with country code, no + or spaces.
 const products = [
   {id:1,name:"Big Attitude",size:"100ml",price:0,notes:"A confident statement scent. Add your fragrance notes here."},
   {id:2,name:"Ameer",size:"100ml",price:0,notes:"An expressive fragrance with a memorable character."},
